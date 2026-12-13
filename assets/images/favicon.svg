@@ -1,0 +1,5 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="4" fill="#38262E"/>
+  <text x="16" y="22" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAF7F4" text-anchor="middle">A</text>
+  <text x="23" y="22" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="600" fill="#DEC0AF" text-anchor="middle">C</text>
+</svg>

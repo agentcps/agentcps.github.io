@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgentCPS 2027 — Collaborative, Adaptive, and Safe Agents for Cyber-Physical Systems</title>
+  <meta name="description" content="AgentCPS 2027 is an inaugural workshop on collaborative, adaptive, and safe AI agents in cyber-physical environments, co-located with CPS-IoT Week 2027.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-wordmark" aria-label="AgentCPS 2027 home">
+        Agent<span class="cps">CPS</span>
+        <span class="year">2027</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cfp.html">Call for Papers</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="committee.html">Committee</a></li>
+        <li><a href="mailto:agent.cps.workshop@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow">CPS-IoT Week 2027</p>
+        <h1 class="hero-title">Agent<span class="cps">CPS</span></h1>
+        <p class="hero-subtitle">Collaborative, Adaptive, and Safe Agents for Cyber-Physical Systems</p>
+        <div class="hero-actions">
+          <a href="cfp.html" class="btn btn-primary">Call for Papers</a>
+          <a href="#important-dates" class="btn btn-outline">Important Dates</a>
+        </div>
+      </div>
+      <div class="hero-diagram">
+        <img
+          src="assets/images/agentcps-hero.svg"
+          alt="Diagram of a distributed agentic cyber-physical system: a central Agent Coordination node connected to Cloud Computing, AI Agents, Robotics and Actuation, Runtime Assurance, Humans, and Sensing"
+          width="560"
+          height="500"
+        >
+      </div>
+    </div>
+  </header>
+
+  <!-- Important Dates -->
+  <section id="important-dates" aria-label="Important dates">
+    <div class="dates-strip">
+      <div class="dates-inner">
+        <div class="date-col">
+          <div class="label">Paper Submission</div>
+          <div class="date">TBD</div>
+        </div>
+        <div class="date-sep" role="separator" aria-hidden="true"></div>
+        <div class="date-col">
+          <div class="label">Notification</div>
+          <div class="date">TBD</div>
+        </div>
+        <div class="date-sep" role="separator" aria-hidden="true"></div>
+        <div class="date-col">
+          <div class="label">Camera-Ready</div>
+          <div class="date">TBD</div>
+        </div>
+      </div>
+      <p class="dates-note">Dates to be confirmed.</p>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section-body">
+      <div class="section-header">
+        <h2>About AgentCPS</h2>
+      </div>
+      <div class="prose">
+        <p>Cyber-physical systems (CPS) and the Internet of Things (IoT) integrate sensing, computation, communication, and control to observe and act upon the physical world. Recent foundation models, multimodal models, and tool-using artificial intelligence agents introduce a different systems regime in which agents can form and revise plans, select models and tools, maintain memory, delegate tasks, coordinate with humans or other agents, and determine when physical actions should be taken.</p>
+        <p>Agentic CPS operate through repeated cycles of observation, planning, tool use, delegation, and action under sensing uncertainty, physical dynamics, deadlines, intermittent communication, and limited energy or computation. Errors may accumulate across long interaction horizons, while a locally reasonable decision may create unsafe collective behavior. Assurance also needs to be renewed as agents, tools, permissions, team composition, and deployment conditions change.</p>
+        <p>AgentCPS brings together researchers across sensing and embedded systems, real-time computing, networking, control, autonomous systems, human-AI interaction, security, and agentic AI to study the design, deployment, and assurance of these systems.</p>
+      </div>
+
+      <!-- Research Pillars -->
+      <div class="pillars" aria-label="Research pillars">
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <circle cx="8"  cy="16" r="4" stroke="currentColor" stroke-width="1.4" fill="none"/>
+            <circle cx="24" cy="8"  r="4" stroke="currentColor" stroke-width="1.4" fill="none"/>
+            <circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="1.4" fill="none"/>
+            <line x1="12" y1="14" x2="20" y2="10" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="12" y1="18" x2="20" y2="22" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <h3>Collaborative</h3>
+          <p>Coordination among agents, humans, sensors, robots, digital twins, and device, edge, and cloud services.</p>
+        </div>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M6 16 Q6 8 16 8 Q26 8 26 16 Q26 24 16 24 Q6 24 6 16Z" stroke="currentColor" stroke-width="1.4" fill="none"/>
+            <path d="M12 16 L15 19 L20 13" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Adaptive</h3>
+          <p>Continual adaptation to changing goals, environments, resources, and team composition.</p>
+        </div>
+        <div class="pillar">
+          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M16 4 L26 9 L26 18 Q26 25 16 28 Q6 25 6 18 L6 9 Z" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+            <path d="M12 16 L15 19 L20 13" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Safe</h3>
+          <p>Traceability, runtime monitoring, enforceable action bounds, intervention, recovery, and continual assurance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Invited Speakers -->
+  <section class="section section-alt" id="speakers">
+    <div class="section-body">
+      <div class="section-header">
+        <h2>Invited Speakers</h2>
+      </div>
+      <p class="speakers-placeholder">Invited speakers will be announced.</p>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CFP Preview -->
+  <section class="section" id="cfp-preview">
+    <div class="section-body">
+      <div class="section-header">
+        <h2>Call for Papers</h2>
+      </div>
+      <p class="cfp-intro">AgentCPS welcomes systems, sensing, networking, optimization, control, security, human-computer interaction, and learning-based approaches to agentic cyber-physical systems.</p>
+      <div class="cfp-categories">
+        <div class="cfp-cat">
+          <h4>Regular Research Papers</h4>
+          <p>Up to 6 pages, including figures and references. Accepted papers receive presentation slots.</p>
+        </div>
+        <div class="cfp-cat">
+          <h4>Short / Work-in-Progress Papers</h4>
+          <p>Up to 3 pages, including figures and references. Selected papers may be presented as lightning talks.</p>
+        </div>
+      </div>
+      <a href="cfp.html" class="btn btn-primary">View Full Call for Papers</a>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Organizers -->
+  <section class="section section-alt" id="organizers">
+    <div class="section-body">
+      <div class="section-header">
+        <h2>Workshop Co-Chairs</h2>
+      </div>
+      <div class="organizers-grid">
+        <div class="organizer">
+          <div class="role">Workshop Co-Chair</div>
+          <div class="name">Pragya Sharma</div>
+          <div class="affil">University of California, Los Angeles</div>
+        </div>
+        <div class="organizer">
+          <div class="role">Workshop Co-Chair</div>
+          <div class="name">Kang Yang</div>
+          <div class="affil">University of California, Los Angeles</div>
+        </div>
+      </div>
+      <a href="committee.html" class="committee-link text-link">View full committee</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="wordmark">Agent<span class="cps">CPS</span> 2027</div>
+        <p>Co-located with CPS-IoT Week 2027</p>
+        <a href="mailto:agent.cps.workshop@gmail.com">agent.cps.workshop@gmail.com</a>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cfp.html">Call for Papers</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="committee.html">Committee</a></li>
+          <li><a href="mailto:agent.cps.workshop@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2027 AgentCPS Workshop Organizers. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
